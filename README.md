@@ -1,17 +1,26 @@
-Project Title: Exploratory Data Analysis (EDA)
+📊 Task 2: Exploratory Data Analysis (EDA)
 
-Description:
-Analyzed dataset to find patterns, structure, and insights.
+📌 Description
 
-Steps:
-- Loaded dataset
-- Checked structure
-- Found missing values
-- Visualized data
-- Generated insights
+In this task, the dataset is analyzed to understand structure, patterns, and quality.
 
-Tools:
-- Python
-- Pandas
-- Matplotlib
-- Seaborn
+🛠️ Tools Used
+
+Python
+Pandas
+Matplotlib
+Seaborn
+
+⚙️ Process
+
+Loaded dataset
+Checked data structure
+Identified missing values
+Performed statistical analysis
+Found patterns in data
+
+🔍 Key Insights
+
+Data distribution understood
+Patterns identified
+Data quality checked
